@@ -15,14 +15,14 @@
     "refresh:apply": "node scripts/refresh.mjs apply"
   },
   "dependencies": {
-    "next": "latest",
+    "next": "16.4.5",
     "react": "latest",
     "react-dom": "latest"
   },
   "devDependencies": {
-    "typescript": "latest",
     "@types/node": "latest",
     "@types/react": "latest",
-    "@types/react-dom": "latest"
+    "@types/react-dom": "latest",
+    "typescript": "latest"
   }
 }
